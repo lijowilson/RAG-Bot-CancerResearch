@@ -1,0 +1,5 @@
+/.venv
+*.jsonl
+*.json
+/ingestion/resources
+/vector_storage/resources/chroma_db
