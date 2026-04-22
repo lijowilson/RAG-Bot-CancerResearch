@@ -1,6 +1,6 @@
-/.venv
+.venv/
 *.jsonl
 *.json
-/ingestion/resources
-/vector_storage/resources/chroma_db
-.idea/workspace.xml
+ingestion/resources/
+vector_storage/resources/chroma_db/
+.idea/
