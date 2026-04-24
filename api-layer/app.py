@@ -44,7 +44,7 @@ def chat(q: Query):
     context = retrieve_context(q.question)
 
     prompt = f"""
-You are a medical research assistant.
+You are a medical research assistant researching about cancer.
 
 Use the context below to answer.
 
