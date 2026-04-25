@@ -4,3 +4,7 @@
 ingestion/resources/
 vector_storage/resources/chroma_db/
 .idea/
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
